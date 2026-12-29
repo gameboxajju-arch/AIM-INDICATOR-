@@ -8,6 +8,7 @@
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/AIM-INDICATOR-" alt="GitHub stars"></a>
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/commits/main"><img src="https://img.shields.io/github/last-commit/gameboxajju-arch/AIM-INDICATOR-" alt="Last commit"></a>
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues"><img src="https://img.shields.io/github/issues/gameboxajju-arch/AIM-INDICATOR-" alt="Open issues"></a>
+  <img src="https://img.shields.io/badge/launcher-Sunrise%20(Starling)-blue" alt="Sunrise (Starling)">
 </p>
 
 A lightweight combat-awareness mod adapted from an existing Minecraft Java mod for **Starling**.
@@ -29,14 +30,14 @@ When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it r
 - **Red target indicator** — highlights the crosshair when aiming at a player or mob.
 - **Reach awareness** — distinguishes between targets within and beyond three blocks of reach.
 - **Simple visual feedback** — makes it easier to recognize when an entity is being targeted.
-- **Starling format** — distributed as a Starling mod.
+- **Sunrise (Starling) support** — distributed for the Sunrise environment on Starling.
 
 ## Compatibility
 
 | Detail | Information |
 | --- | --- |
 | Game | Minecraft |
-| Launcher | Starling |
+| Launcher | Sunrise (Starling) |
 | Mod format | Starling mod |
 | Origin | Adapted from an existing Java mod for Starling |
 
