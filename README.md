@@ -43,6 +43,12 @@ When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it r
 
 > This repository contains the Starling version. It is not distributed as a standalone Java mod.
 
+## Requirements
+
+- Minecraft.
+- Sunrise running on Starling.
+- A release of AIM INDICATOR that is compatible with your installed game and launcher versions. Check the release notes before installing.
+
 ## Installation
 
 1. Open the [latest release](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest).
@@ -68,13 +74,13 @@ The player is hittable, within three blocks of reach.
 
 ### Not Hittable
 
-The player is unable to be hit, they are farther than three blocks away.
+The player cannot be hit because they are farther than three blocks away.
 
 ![Not Hittable — player farther than three blocks](Screenshot_20261229_103852_io.github.juanluci.starling.jpg)
 
 ## Downloads
 
-Get the latest available build from [GitHub Releases](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases).
+Get the latest available build from [GitHub Releases](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases). Check the release notes for compatibility information and any version-specific instructions.
 
 ## Support
 
