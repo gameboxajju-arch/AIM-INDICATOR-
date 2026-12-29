@@ -1,36 +1,58 @@
-Crosshair Indicator
+# AIM INDICATOR
 
-A simple yet useful mod that improves combat awareness by displaying attack eligibility directly through the crosshair.
+A lightweight combat-awareness mod adapted from an existing Minecraft Java mod for use with **Starling**.
 
-Features
+AIM INDICATOR makes target feedback easier to notice: when your crosshair is aimed at a player or a mob, the crosshair highlights red.
 
-- Visual Attack Indicator: Shows whether a target can currently be hit.
-- Clear Feedback: Makes attack eligibility easier to understand at a glance.
-- Not Hittable Indicator: Displays when a player is out of reach (more than 3 blocks away).
-- Vanilla-Inspired: Works similarly to Minecraft's Vanilla Attack Indicator, but provides more visible and accessible feedback through the crosshair.
-- Always Informative: Not limited to fully charged attacks.
+## Features
 
-How It Works
+- **Target feedback** — highlights the crosshair red when aiming at a player or mob.
+- **Clear visual cue** — makes it easier to recognize a targeted entity at a glance.
+- **Combat awareness** — helps you understand when an entity is being targeted without relying only on the vanilla attack indicator.
+- **Starling-ready** — packaged for use with the Starling launcher.
 
-The crosshair changes its visual feedback depending on whether the targeted player is within hitting range.
+## Compatibility
 
-Status| Description
-Hittable| The target is within hitting range.
-Not Hittable| The target is more than 3 blocks away.
+- **Launcher:** Starling
+- **Game:** Minecraft
+- **Mod format:** Starling mod
+- **Origin:** Adapted from an existing Java mod for Starling
 
-Compatibility
+> This repository distributes the Starling version. It is not presented as a standalone Java mod.
 
-- Launcher: Starling
-- Edition: Minecraft Java Edition
+## Installation
 
-Installation
+1. Open the [latest release](../../releases/latest).
+2. Download the release asset provided for AIM INDICATOR.
+3. Install/import it through Starling.
+4. Launch Minecraft with the mod enabled.
 
-1. Download the latest release.
-2. Install the mod through Starling.
-3. Launch the game and enjoy improved combat feedback.
+If Starling shows a different import flow in your version, follow the launcher's on-screen instructions.
 
-Credits
+## How it works
 
-Developed by azhar
+Aim your crosshair at a player or mob. The crosshair highlights red to provide a clear visual indication that an entity is being targeted.
 
-Made for the Starling community.
+## Downloads
+
+Get the latest available build from [GitHub Releases](../../releases).
+
+## Screenshots
+
+Gameplay screenshots will be added here.
+
+## Support and feedback
+
+- Found a bug? Open a [bug report](../../issues/new?template=bug_report.yml).
+- Have an idea? Open a [feature request](../../issues/new?template=feature_request.yml).
+- Before reporting an issue, check the [FAQ](docs/FAQ.md).
+
+## Credits
+
+Created and maintained by **azhar** for the Starling community.
+
+AIM INDICATOR is an adaptation of an existing Java mod for the Starling environment. Original-project attribution and license details should be added here once confirmed.
+
+---
+
+*Project name: AIM INDICATOR*
