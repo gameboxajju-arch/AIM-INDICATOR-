@@ -10,12 +10,15 @@ The project is distributed as a **Starling mod**. It was adapted from an existin
 
 ## How do I install it?
 
-Download the asset from the [latest release](../releases/latest), then import/install and enable it through Starling. See the [installation guide](INSTALLATION.md).
+Download the asset from the [latest release](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest), then import/install and enable it through Starling. See the [installation guide](INSTALLATION.md).
 
-## Does it change the Minecraft crosshair permanently?
+## What does the reach feedback mean?
 
-The documented feature is a red highlight when aiming at a player or mob. Refer to the gameplay screenshots in the README once they are added.
+- **Hittable:** the player is within three blocks of reach.
+- **Not Hittable:** the player is farther than three blocks away and cannot be hit.
+
+See the [screenshots in the README](../#screenshots).
 
 ## Where can I report a problem?
 
-Use the [bug report form](../issues/new?template=bug_report.yml). Include your Minecraft version, Starling version, and clear reproduction steps.
+Use the [bug report form](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=bug_report.yml). Include your Minecraft version, Starling version, and clear reproduction steps.
