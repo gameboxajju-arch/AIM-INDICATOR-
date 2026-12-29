@@ -8,7 +8,6 @@
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/AIM-INDICATOR-" alt="GitHub stars"></a>
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/commits/main"><img src="https://img.shields.io/github/last-commit/gameboxajju-arch/AIM-INDICATOR-" alt="Last commit"></a>
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues"><img src="https://img.shields.io/github/issues/gameboxajju-arch/AIM-INDICATOR-" alt="Open issues"></a>
-  <img src="https://img.shields.io/badge/launcher-Sunrise%20(Starling)-blue" alt="Sunrise (Starling)">
 </p>
 
 A lightweight combat-awareness mod adapted from an existing Minecraft Java mod for **Starling**.
