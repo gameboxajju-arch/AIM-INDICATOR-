@@ -8,6 +8,7 @@
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/AIM-INDICATOR-" alt="GitHub stars"></a>
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/commits/main"><img src="https://img.shields.io/github/last-commit/gameboxajju-arch/AIM-INDICATOR-" alt="Last commit"></a>
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues"><img src="https://img.shields.io/github/issues/gameboxajju-arch/AIM-INDICATOR-" alt="Open issues"></a>
+  <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/actions/workflows/repository-checks.yml"><img src="https://github.com/gameboxajju-arch/AIM-INDICATOR-/actions/workflows/repository-checks.yml/badge.svg" alt="Repository checks"></a>
   <img src="https://img.shields.io/badge/language-Rust-orange" alt="Language: Rust">
 </p>
 
@@ -90,6 +91,7 @@ Get the latest available build from [GitHub Releases](https://github.com/gamebox
 - [Release checklist](docs/RELEASING.md)
 - [Contributing guide](CONTRIBUTING.md)
 - [Security policy](SECURITY.md)
+- [Release notes configuration](.github/release.yml)
 
 ## Support
 
@@ -97,11 +99,17 @@ Get the latest available build from [GitHub Releases](https://github.com/gamebox
 - **Feature request:** [Suggest an improvement](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=feature_request.yml)
 - **FAQ:** Read the [frequently asked questions](docs/FAQ.md).
 
-## Credits
+## Automation
 
-Created and maintained by **azhar** for the Starling community.
+The repository checks workflow runs on pushes and pull requests targeting `main`. It verifies that the required project files are present and that local links and images referenced by the README exist. It does not build or test the `.smod` package.
 
-AIM INDICATOR is an adaptation of an existing Java mod for the Starling environment. Original-project attribution and license details should be added once confirmed.
+GitHub release notes are grouped by change type using [`.github/release.yml`](.github/release.yml). See the [release checklist](docs/RELEASING.md) before publishing a release.
+
+## Credits and license
+
+Created and maintained by **Azhar** for the Starling community.
+
+AIM INDICATOR includes an adaptation of **Crosshair Indicator** by **SwimmingDog1** and **MGC8**, originally released under **CC0-1.0**. The original CC0-1.0 material remains public domain. Azhar's additions and changes are covered by the separate terms in the [LICENSE](LICENSE) file.
 
 ---
 
