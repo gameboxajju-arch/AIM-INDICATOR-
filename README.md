@@ -65,6 +65,10 @@ Aim your crosshair at a player or mob. The indicator changes to red when an enti
 
 The screenshots below show the reach feedback:
 
+## Gameplay demo
+
+![AIM INDICATOR gameplay demonstration](aim-indicator-demo.gif)
+
 ## Screenshots
 
 ### Hittable
