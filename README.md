@@ -39,7 +39,13 @@ Get the latest available build from [GitHub Releases](https://github.com/gamebox
 
 ## Screenshots
 
-Gameplay screenshots will be added here.
+### Hittable
+
+The player is hittable, within three blocks of reach.
+
+### Not Hittable
+
+The player is unable to be hit, they are farther than three blocks away.
 
 ## Support and feedback
 
