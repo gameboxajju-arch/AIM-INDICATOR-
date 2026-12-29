@@ -1,0 +1,58 @@
+name: Package validation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-package:
+    name: Validate .smod package and create checksum
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate package archive
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, BadZipFile
+
+          package = Path("aim-indicator.smod")
+          if not package.is_file() or package.stat().st_size == 0:
+              raise SystemExit("aim-indicator.smod is missing or empty")
+
+          try:
+              with ZipFile(package) as archive:
+                  bad_file = archive.testzip()
+                  if bad_file:
+                      raise SystemExit(f"Corrupt archive member: {bad_file}")
+                  names = set(archive.namelist())
+          except BadZipFile:
+              raise SystemExit("aim-indicator.smod is not a valid ZIP archive")
+
+          required = {"sunrise-mod.toml", "Cargo.toml", "src/lib.rs"}
+          missing = sorted(required - names)
+          if missing:
+              raise SystemExit("Missing required package files: " + ", ".join(missing))
+
+          print(f"Package archive is valid ({len(names)} entries).")
+          print("Required manifest, Cargo.toml, and Rust entry point are present.")
+          PY
+
+      - name: Generate SHA-256 checksum
+        run: sha256sum aim-indicator.smod > aim-indicator.smod.sha256
+
+      - name: Upload checksum artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: aim-indicator-sha256
+          path: aim-indicator.smod.sha256
+          if-no-files-found: error
+          retention-days: 90
