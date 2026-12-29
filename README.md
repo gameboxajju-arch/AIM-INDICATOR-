@@ -1,4 +1,4 @@
-![AIM INDICATOR banner](aim-indicator-banner.png)
+![AIM INDICATOR banner](aim_indicator_banner.gif)
 
 # AIM INDICATOR
 
