@@ -1,0 +1,49 @@
+name: Repository checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-repository:
+    name: Validate repository files and README links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate required project files
+        run: |
+          set -eu
+          for file in README.md LICENSE Icon.png aim-indicator-banner.png aim-indicator.smod; do
+            test -s "$file" || { echo "Missing or empty required file: $file"; exit 1; }
+          done
+
+      - name: Validate local README links and images
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          readme = Path("README.md").read_text(encoding="utf-8")
+          refs = re.findall(r'!\[[^]]*\]\(([^)]+)\)|(?<!!)\[[^]]*\]\(([^)]+)\)', readme)
+          missing = []
+          for pair in refs:
+              target = next((x for x in pair if x), "")
+              if not target or "://" in target or target.startswith("#") or target.startswith("mailto:"):
+                  continue
+              target = target.split("#", 1)[0]
+              if target and not Path(target).exists():
+                  missing.append(target)
+          if missing:
+              print("Missing local README targets:")
+              for item in sorted(set(missing)):
+                  print(f"- {item}")
+              raise SystemExit(1)
+          print("All local README links and images exist.")
+          PY
