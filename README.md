@@ -22,7 +22,7 @@ AIM INDICATOR makes target feedback easier to notice: when your crosshair is aim
 
 ## Installation
 
-1. Open the [latest release](../../releases/latest).
+1. Open the [latest release](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest).
 2. Download the release asset provided for AIM INDICATOR.
 3. Install/import it through Starling.
 4. Launch Minecraft with the mod enabled.
@@ -35,7 +35,7 @@ Aim your crosshair at a player or mob. The crosshair highlights red to provide a
 
 ## Downloads
 
-Get the latest available build from [GitHub Releases](../../releases).
+Get the latest available build from [GitHub Releases](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases).
 
 ## Screenshots
 
@@ -43,8 +43,8 @@ Gameplay screenshots will be added here.
 
 ## Support and feedback
 
-- Found a bug? Open a [bug report](../../issues/new?template=bug_report.yml).
-- Have an idea? Open a [feature request](../../issues/new?template=feature_request.yml).
+- Found a bug? Open a [bug report](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=bug_report.yml).
+- Have an idea? Open a [feature request](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=feature_request.yml).
 - Before reporting an issue, check the [FAQ](docs/FAQ.md).
 
 ## Credits
