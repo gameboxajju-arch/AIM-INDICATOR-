@@ -6,4 +6,5 @@ This project uses a simple release-by-release changelog. Dates and version numbe
 
 ## Unreleased
 
-- No unreleased changes recorded yet.
+- Documented the confirmed Minecraft 26.3 and Starling 0.9.3 compatibility environment.
+- Added automated .smod archive validation and SHA-256 checksum generation.
