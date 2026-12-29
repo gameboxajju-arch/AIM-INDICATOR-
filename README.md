@@ -37,8 +37,8 @@ When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it r
 
 | Detail | Information |
 | --- | --- |
-| Game | Minecraft |
-| Launcher | Sunrise (Starling) |
+| Game | Minecraft 26.3 |
+| Platform | Starling 0.9.3 |
 | Mod format | Starling mod |
 | Origin | Adapted from an existing Java mod for Starling |
 
@@ -46,9 +46,9 @@ When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it r
 
 ## Requirements
 
-- Minecraft.
-- Sunrise running on Starling.
-- A release of AIM INDICATOR that is compatible with your installed game and launcher versions. Check the release notes before installing.
+- Minecraft 26.3.
+- Starling 0.9.3.
+- A release of AIM INDICATOR that is compatible with this environment. Other Minecraft or Starling versions have not been confirmed.
 
 ## Installation
 
@@ -85,6 +85,7 @@ Get the latest available build from [GitHub Releases](https://github.com/gamebox
 
 ## Project documentation
 
+- [Compatibility](docs/COMPATIBILITY.md)
 - [Installation guide](docs/INSTALLATION.md)
 - [Frequently asked questions](docs/FAQ.md)
 - [Changelog](CHANGELOG.md)
@@ -101,7 +102,7 @@ Get the latest available build from [GitHub Releases](https://github.com/gamebox
 
 ## Automation
 
-The repository checks workflow runs on pushes and pull requests targeting `main`. It verifies that the required project files are present and that local links and images referenced by the README exist. It does not build or test the `.smod` package.
+The repository checks workflow runs on pushes and pull requests targeting `main`. It verifies required files and local README links. The package-validation workflow checks the `.smod` ZIP archive, verifies required package files, and generates a SHA-256 checksum artifact. Neither workflow launches Minecraft or proves in-game behavior.
 
 GitHub release notes are grouped by change type using [`.github/release.yml`](.github/release.yml). See the [release checklist](docs/RELEASING.md) before publishing a release.
 
