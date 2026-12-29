@@ -1,6 +1,6 @@
 ![AIM INDICATOR banner](aim-indicator-banner.png)
 
-# AIM INDICATOR
+# 🎯 AIM INDICATOR
 
 <p align="center">
   <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest"><img src="https://img.shields.io/github/v/release/gameboxajju-arch/AIM-INDICATOR-" alt="Latest release"></a>
@@ -26,14 +26,14 @@ When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it r
   <a href="#support">Support</a>
 </p>
 
-## Features
+## ✨ Features
 
-- **Red target indicator** — highlights the crosshair when aiming at a player or mob.
-- **Reach awareness** — distinguishes between targets within and beyond three blocks of reach.
-- **Simple visual feedback** — makes it easier to recognize when an entity is being targeted.
-- **Sunrise (Starling) support** — distributed for the Sunrise environment on Starling.
+- 🎯 **Red target indicator** — highlights the crosshair when aiming at a player or mob.
+- 📏 **Reach awareness** — distinguishes between targets within and beyond three blocks of reach.
+- 👀 **Simple visual feedback** — makes it easier to recognize when an entity is being targeted.
+- 🌅 **Sunrise (Starling) support** — distributed for the Sunrise environment on Starling.
 
-## Compatibility
+## 🧩 Compatibility
 
 | Detail | Information |
 | --- | --- |
@@ -44,13 +44,13 @@ When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it r
 
 > This repository contains the Starling version. It is not distributed as a standalone Java mod.
 
-## Requirements
+## 📋 Requirements
 
 - Minecraft 26.3.
 - Starling 0.9.3.
 - A release of AIM INDICATOR that is compatible with this environment. Other Minecraft or Starling versions have not been confirmed.
 
-## Installation
+## 📥 Installation
 
 1. Open the [latest release](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest).
 2. Download the AIM INDICATOR release file.
@@ -59,35 +59,35 @@ When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it r
 
 If the import steps differ in your Starling version, follow the launcher's on-screen instructions.
 
-## How it works
+## ⚙️ How it works
 
 Aim your crosshair at a player or mob. The indicator changes to red when an entity is targeted.
 
 The screenshots below show the reach feedback:
 
-## Gameplay demo
+## 🎬 Gameplay demo
 
 ![AIM INDICATOR gameplay demonstration](aim-indicator-demo.gif)
 
-## Screenshots
+## 🖼️ Screenshots
 
-### Hittable
+### ✅ Hittable
 
 The player is hittable, within three blocks of reach.
 
 ![Hittable — player within three blocks](Screenshot_20261229_103639_io.github.juanluci.starling.jpg)
 
-### Not Hittable
+### ❌ Not Hittable
 
 The player cannot be hit because they are farther than three blocks away.
 
 ![Not Hittable — player farther than three blocks](Screenshot_20261229_103852_io.github.juanluci.starling.jpg)
 
-## Downloads
+## ⬇️ Downloads
 
 Get the latest available build from [GitHub Releases](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases). Check the release notes for compatibility information and any version-specific instructions.
 
-## Project documentation
+## 📚 Project documentation
 
 - [Compatibility](docs/COMPATIBILITY.md)
 - [Installation guide](docs/INSTALLATION.md)
@@ -98,19 +98,19 @@ Get the latest available build from [GitHub Releases](https://github.com/gamebox
 - [Security policy](SECURITY.md)
 - [Release notes configuration](.github/release.yml)
 
-## Support
+## 🛠️ Support
 
-- **Bug report:** [Report a problem](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=bug_report.yml)
-- **Feature request:** [Suggest an improvement](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=feature_request.yml)
-- **FAQ:** Read the [frequently asked questions](docs/FAQ.md).
+- 🐛 **Bug report:** [Report a problem](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=bug_report.yml)
+- 💡 **Feature request:** [Suggest an improvement](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=feature_request.yml)
+- ❓ **FAQ:** Read the [frequently asked questions](docs/FAQ.md).
 
-## Automation
+## 🤖 Automation
 
 The repository checks workflow runs on pushes and pull requests targeting `main`. It verifies required files and local README links. The package-validation workflow checks the `.smod` ZIP archive, verifies required package files, and generates a SHA-256 checksum artifact. Neither workflow launches Minecraft or proves in-game behavior.
 
 GitHub release notes are grouped by change type using [`.github/release.yml`](.github/release.yml). See the [release checklist](docs/RELEASING.md) before publishing a release.
 
-## Credits and license
+## 🙌 Credits and license
 
 Created and maintained by **Azhar** for the Starling community.
 
