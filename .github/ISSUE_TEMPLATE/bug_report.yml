@@ -1,0 +1,48 @@
+name: Bug report
+description: Report a problem with AIM INDICATOR
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Please search existing issues before submitting. Do not include passwords, tokens, or other private information."
+  - type: input
+    id: minecraft
+    attributes:
+      label: Minecraft version
+      placeholder: "Example: 1.xx.x"
+    validations:
+      required: true
+  - type: input
+    id: starling
+    attributes:
+      label: Starling version
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the problem clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: "1. Enable AIM INDICATOR..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or logs
+      description: Add relevant screenshots or logs if available.
+    validations:
+      required: false
