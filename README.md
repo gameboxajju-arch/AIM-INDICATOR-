@@ -2,42 +2,60 @@
 
 # AIM INDICATOR
 
-A lightweight combat-awareness mod adapted from an existing Minecraft Java mod for use with **Starling**.
+<p align="center">
+  <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest"><img src="https://img.shields.io/github/v/release/gameboxajju-arch/AIM-INDICATOR-" alt="Latest release"></a>
+  <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases"><img src="https://img.shields.io/github/downloads/gameboxajju-arch/AIM-INDICATOR-/total" alt="Total downloads"></a>
+  <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/stargazers"><img src="https://img.shields.io/github/stars/gameboxajju-arch/AIM-INDICATOR-" alt="GitHub stars"></a>
+  <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/commits/main"><img src="https://img.shields.io/github/last-commit/gameboxajju-arch/AIM-INDICATOR-" alt="Last commit"></a>
+  <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues"><img src="https://img.shields.io/github/issues/gameboxajju-arch/AIM-INDICATOR-" alt="Open issues"></a>
+</p>
 
-AIM INDICATOR makes target feedback easier to notice: when your crosshair is aimed at a player or a mob, the crosshair highlights red.
+A lightweight combat-awareness mod adapted from an existing Minecraft Java mod for **Starling**.
+
+When your crosshair is aimed at a player or mob, **AIM INDICATOR highlights it red**, giving you a clear visual cue that you are targeting an entity.
+
+<p align="center">
+  <a href="https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest"><strong>Download latest release</strong></a>
+  ·
+  <a href="#installation">Installation</a>
+  ·
+  <a href="#screenshots">Screenshots</a>
+  ·
+  <a href="#support">Support</a>
+</p>
 
 ## Features
 
-- **Target feedback** — highlights the crosshair red when aiming at a player or mob.
-- **Clear visual cue** — makes it easier to recognize a targeted entity at a glance.
-- **Combat awareness** — helps you understand when an entity is being targeted without relying only on the vanilla attack indicator.
-- **Starling-ready** — packaged for use with the Starling launcher.
+- **Red target indicator** — highlights the crosshair when aiming at a player or mob.
+- **Reach awareness** — distinguishes between targets within and beyond three blocks of reach.
+- **Simple visual feedback** — makes it easier to recognize when an entity is being targeted.
+- **Starling format** — distributed as a Starling mod.
 
 ## Compatibility
 
-- **Launcher:** Starling
-- **Game:** Minecraft
-- **Mod format:** Starling mod
-- **Origin:** Adapted from an existing Java mod for Starling
+| Detail | Information |
+| --- | --- |
+| Game | Minecraft |
+| Launcher | Starling |
+| Mod format | Starling mod |
+| Origin | Adapted from an existing Java mod for Starling |
 
-> This repository distributes the Starling version. It is not presented as a standalone Java mod.
+> This repository contains the Starling version. It is not distributed as a standalone Java mod.
 
 ## Installation
 
 1. Open the [latest release](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases/latest).
-2. Download the release asset provided for AIM INDICATOR.
-3. Install/import it through Starling.
-4. Launch Minecraft with the mod enabled.
+2. Download the AIM INDICATOR release file.
+3. Import or install the file through Starling.
+4. Enable the mod and launch Minecraft.
 
-If Starling shows a different import flow in your version, follow the launcher's on-screen instructions.
+If the import steps differ in your Starling version, follow the launcher's on-screen instructions.
 
 ## How it works
 
-Aim your crosshair at a player or mob. The crosshair highlights red to provide a clear visual indication that an entity is being targeted.
+Aim your crosshair at a player or mob. The indicator changes to red when an entity is targeted.
 
-## Downloads
-
-Get the latest available build from [GitHub Releases](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases).
+The screenshots below show the reach feedback:
 
 ## Screenshots
 
@@ -53,18 +71,24 @@ The player is unable to be hit, they are farther than three blocks away.
 
 ![Not Hittable — player farther than three blocks](Screenshot_20261229_103852_io.github.juanluci.starling.jpg)
 
-## Support and feedback
+## Downloads
 
-- Found a bug? Open a [bug report](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=bug_report.yml).
-- Have an idea? Open a [feature request](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=feature_request.yml).
-- Before reporting an issue, check the [FAQ](docs/FAQ.md).
+Get the latest available build from [GitHub Releases](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases).
+
+## Support
+
+- **Bug report:** [Report a problem](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=bug_report.yml)
+- **Feature request:** [Suggest an improvement](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=feature_request.yml)
+- **FAQ:** Read the [frequently asked questions](docs/FAQ.md).
 
 ## Credits
 
 Created and maintained by **azhar** for the Starling community.
 
-AIM INDICATOR is an adaptation of an existing Java mod for the Starling environment. Original-project attribution and license details should be added here once confirmed.
+AIM INDICATOR is an adaptation of an existing Java mod for the Starling environment. Original-project attribution and license details should be added once confirmed.
 
 ---
 
-*Project name: AIM INDICATOR*
+<p align="center">
+  <sub>Made for the Starling community · Project: AIM INDICATOR</sub>
+</p>
