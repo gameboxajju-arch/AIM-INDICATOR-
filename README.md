@@ -1,3 +1,5 @@
+![AIM INDICATOR banner](aim-indicator-banner.png)
+
 # AIM INDICATOR
 
 A lightweight combat-awareness mod adapted from an existing Minecraft Java mod for use with **Starling**.
