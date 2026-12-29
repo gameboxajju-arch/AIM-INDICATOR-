@@ -82,6 +82,15 @@ The player cannot be hit because they are farther than three blocks away.
 
 Get the latest available build from [GitHub Releases](https://github.com/gameboxajju-arch/AIM-INDICATOR-/releases). Check the release notes for compatibility information and any version-specific instructions.
 
+## Project documentation
+
+- [Installation guide](docs/INSTALLATION.md)
+- [Frequently asked questions](docs/FAQ.md)
+- [Changelog](CHANGELOG.md)
+- [Release checklist](docs/RELEASING.md)
+- [Contributing guide](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+
 ## Support
 
 - **Bug report:** [Report a problem](https://github.com/gameboxajju-arch/AIM-INDICATOR-/issues/new?template=bug_report.yml)
